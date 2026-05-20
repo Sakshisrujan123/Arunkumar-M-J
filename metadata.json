@@ -1,0 +1,6 @@
+{
+  "name": "Lesson Planner",
+  "description": "Create, customize, and print interactive chapter-wise lesson plans in all Indian languages as A4 PDFs, complete with audio, video, images, and embedded interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
